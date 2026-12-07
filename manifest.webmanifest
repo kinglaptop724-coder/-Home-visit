@@ -1,0 +1,17 @@
+{
+  "name": "ระบบเยี่ยมบ้านนักเรียน",
+  "short_name": "เยี่ยมบ้าน",
+  "description": "ระบบเยี่ยมบ้านนักเรียน โรงเรียนอนุบาลชุมชนหนองบัวแดง",
+  "lang": "th",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#EAF1FF",
+  "theme_color": "#4472D8",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
